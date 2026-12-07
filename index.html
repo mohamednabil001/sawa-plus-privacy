@@ -48,30 +48,30 @@
   <p>Sawa Plus Pro is a media player. It does <strong>not</strong> provide, host, sell or control any channels, films, series or other content. You add your own playlist or service, obtained from your own content provider, and the app plays what that provider makes available to you. The developer is not responsible for third-party content, its availability or its legality; questions about content belong with your provider.</p>
 
   <h3>2. No account with us</h3>
-  <p>The app has no sign-up and no user account with the developer. Logins you use in the app (for example a provider username and password, or an activation code) belong to your provider, not to us.</p>
+  <p>The app has no sign-up and no user account with the developer. Provider logins you use in the app (for example a provider username and password) belong to your provider. An activation code or a Smart Connect code only links the app on your device to El Safwa's activation service or Smart Connect service (see section 4); it does not create an account.</p>
 
   <h3>3. What stays on your device</h3>
-  <p>The following is stored <strong>locally on your device only</strong> and is not sent to the developer:</p>
+  <p>The following is stored <strong>locally on your device</strong>:</p>
   <ul>
     <li>playlists, server addresses, usernames, passwords and activation codes you enter;</li>
     <li>favorites, watch history, "continue watching", profiles, parental-control settings and PIN, and all app settings;</li>
     <li>films or episodes you choose to download for offline viewing.</li>
   </ul>
-  <p>The developer does not operate a server that receives this information. Uninstalling the app or clearing its data removes it.</p>
+  <p>Favorites, history, "continue watching", profiles, parental-control settings, app settings and downloads are never sent to the developer. Playlists, logins and codes are sent only as described in section 4. Uninstalling the app or clearing its data removes everything stored on your device.</p>
 
   <h3>4. Where the app connects, and what is sent</h3>
   <p>Like any internet app, every connection reveals your device's IP address and basic technical request information (such as the app's network user-agent) to the server it connects to. Beyond that:</p>
   <ul>
     <li><strong>Your content provider</strong> – the app connects to the provider and addresses you add, sending the login details you entered there, to load your lists and play your streams. That provider's own privacy policy applies.</li>
-    <li><strong>Activation codes</strong> – if you sign in to a provider with an activation code, the app sends the code and the app's device identifier (see section 5) to that provider's activation service, so the provider can link the code to your device.</li>
+    <li><strong>Activation codes (El Safwa's activation service)</strong> – if you sign in with an activation code, the app sends the code and the app's device identifier (see section 5) to the activation service operated by El Safwa, which links the code to your device. The service sends back the provider login details that belong to that code (server address, username and password), and the app stores them on your device. In this sign-in, the app does not upload any provider username or password.</li>
     <li><strong>App configuration</strong> – at start the app downloads a small configuration file (app settings and the list of supported services) from Google Firebase Realtime Database, with GitHub and jsDelivr as backups. These are plain downloads: nothing about you is sent. Policies: <a href="https://policies.google.com/privacy" rel="noopener">Google</a>, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub</a>, <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" rel="noopener">jsDelivr</a>.</li>
     <li><strong>TMDB (The Movie Database)</strong> – to show posters, descriptions and ratings, the app sends a film or series title, its year and the app's language to TMDB, and loads pictures from TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. <a href="https://www.themoviedb.org/privacy-policy" rel="noopener">TMDB privacy policy</a>.</li>
-    <li><strong>Smart Connect (optional)</strong> – only if you use the Smart Connect feature with a Smart Connect code: the app sends the code and the device identifier to the Smart Connect relay service (operated by a partner), and, on first activation, your provider's server address, username and password so the relay can connect to that provider for you. Your provider's lists (and, depending on the package, streams) then pass through the relay, and the app reports which provider addresses worked. If you do not use Smart Connect, nothing is sent to the relay.</li>
+    <li><strong>Smart Connect (optional)</strong> – only if you use the Smart Connect feature with a Smart Connect code: the app sends the code and the device identifier to the Smart Connect service operated by El Safwa, to check the code and link it to your device. Each time one of your playlists is connected through Smart Connect (including automatic renewals while you use it), the app also sends that playlist's provider server address, username and password, so the service can connect to your provider for you. The service sends back the connection details to use, the state of your package and the data left. Your provider's lists (and, depending on the package, streams) then pass through the service, and the app reports which provider addresses worked. If you do not use Smart Connect, nothing is sent to this service.</li>
     <li><strong>Contact links</strong> – if you tap a support or WhatsApp contact link shown in the app, that app or website opens; its own policy applies.</li>
   </ul>
 
   <h3>5. Device identifier</h3>
-  <p>The app creates an app-specific device identifier derived (through a one-way hash) from Android's per-app identifier (<code>ANDROID_ID</code>). It is shown to you in the app and is used <strong>only for app functionality</strong>: linking an activation code or a Smart Connect code to your device. It is <strong>not</strong> used for advertising, analytics or tracking you across apps or websites, and it is not sent to the developer.</p>
+  <p>The app creates an app-specific device identifier derived (through a one-way hash) from Android's per-app identifier (<code>ANDROID_ID</code>). It is shown to you in the app (Settings) and is used <strong>only for app functionality</strong>: linking an activation code or a Smart Connect code to your device. For that purpose it is sent to El Safwa's activation service when you sign in with an activation code, and to El Safwa's Smart Connect service if you use Smart Connect. It is <strong>not</strong> used for advertising, analytics or tracking you across apps or websites. You can ask us to delete it (section 12).</p>
 
   <h3>6. No analytics, no ads, no selling</h3>
   <ul>
@@ -83,7 +83,7 @@
   <p>The app uses: internet access (to play your content), a foreground service (to finish downloads you started, with a visible notification) and a wake lock (so the screen does not sleep while a video plays). It does not access your contacts, location, camera, microphone or files outside the app.</p>
 
   <h3>8. Security and retention</h3>
-  <p>Information you enter is kept in the app's private storage on your device for as long as you keep it there; you can delete playlists, favorites and downloads in the app at any time, or remove everything by clearing the app's data or uninstalling it. Connections to TMDB, the configuration hosts and the Smart Connect relay use encrypted HTTPS; connections to your provider use whatever address that provider gives you.</p>
+  <p>Information you enter is kept in the app's private storage on your device for as long as you keep it there; you can delete playlists, favorites and downloads in the app at any time, or remove everything by clearing the app's data or uninstalling it. Connections to TMDB, the configuration hosts and the Smart Connect service use encrypted HTTPS. The activation service and your provider may use unencrypted HTTP, depending on the address in use.</p>
 
   <h3>9. Children</h3>
   <p>The app is not directed at children under 13 and is not designed for them. It offers optional parental controls (locked categories and a PIN) that parents can use.</p>
@@ -97,7 +97,7 @@
   <h3 id="data-deletion">12. Data Deletion Request</h3>
   <p>This section explains how to ask El Safwa, the developer of <strong>Sawa Plus Pro</strong>, to delete your data.</p>
   <p><strong>How to request deletion:</strong> send an email to <a href="mailto:support@safwa.vip">support@safwa.vip</a> from your contact address and include your <strong>Device ID</strong> (shown in the app under Settings).</p>
-  <p><strong>What is deleted:</strong> the device identifier linked to your activation on our activation service.</p>
+  <p><strong>What is deleted:</strong> the device identifier linked to your activation on our activation service, together with any Smart Connect data linked to it (the link between your code and your device, and the provider address and login details sent through Smart Connect).</p>
   <p><strong>What is retained:</strong> nothing else. Your favorites, history, profiles and settings are stored only on your device and are removed when you clear the app's data or uninstall the app.</p>
   <p><strong>Timeframe:</strong> deletion is completed within 30 days of your request.</p>
 </section>
@@ -113,30 +113,30 @@
   <p>Sawa Plus Pro مشغّل وسائط فقط. التطبيق <strong>لا</strong> يقدّم ولا يستضيف ولا يبيع ولا يتحكّم في أي قنوات أو أفلام أو مسلسلات أو أي محتوى آخر. أنت تضيف قائمة التشغيل أو الخدمة الخاصة بك التي تحصل عليها من مزوّد المحتوى الخاص بك، ويقوم التطبيق بتشغيل ما يتيحه لك هذا المزوّد. المطوّر غير مسؤول عن محتوى الأطراف الثالثة أو توفّره أو قانونيته، والأسئلة المتعلقة بالمحتوى توجَّه إلى مزوّدك.</p>
 
   <h3>2. لا يوجد حساب لدينا</h3>
-  <p>لا يتطلّب التطبيق أي تسجيل ولا يوجد حساب مستخدم لدى المطوّر. بيانات الدخول التي تستخدمها في التطبيق (مثل اسم المستخدم وكلمة المرور لدى المزوّد، أو كود التفعيل) تخصّ مزوّدك وليست لدينا.</p>
+  <p>لا يتطلّب التطبيق أي تسجيل ولا يوجد حساب مستخدم لدى المطوّر. بيانات الدخول لدى المزوّد التي تستخدمها في التطبيق (مثل اسم المستخدم وكلمة المرور) تخصّ مزوّدك. أما كود التفعيل أو كود Smart Connect فيربط التطبيق على جهازك بخدمة التفعيل أو خدمة Smart Connect التي تديرهما الصفوة El Safwa (انظر البند 4)، ولا يُنشئ حسابًا.</p>
 
   <h3>3. ما يبقى على جهازك</h3>
-  <p>البيانات التالية تُحفظ <strong>محليًا على جهازك فقط</strong> ولا تُرسل إلى المطوّر:</p>
+  <p>البيانات التالية تُحفظ <strong>محليًا على جهازك</strong>:</p>
   <ul>
     <li>قوائم التشغيل وعناوين السيرفرات وأسماء المستخدمين وكلمات المرور وأكواد التفعيل التي تُدخلها؛</li>
     <li>المفضّلة وسجل المشاهدة و"متابعة المشاهدة" والملفات الشخصية وإعدادات الرقابة الأبوية ورقمها السري وكل إعدادات التطبيق؛</li>
     <li>الأفلام أو الحلقات التي تختار تنزيلها للمشاهدة دون اتصال.</li>
   </ul>
-  <p>لا يشغّل المطوّر أي سيرفر يستقبل هذه المعلومات. حذف التطبيق أو مسح بياناته يزيلها.</p>
+  <p>المفضّلة وسجل المشاهدة و"متابعة المشاهدة" والملفات الشخصية وإعدادات الرقابة الأبوية وإعدادات التطبيق والتنزيلات لا تُرسل إلى المطوّر أبدًا. أما قوائم التشغيل وبيانات الدخول والأكواد فتُرسل فقط كما هو موضّح في البند 4. حذف التطبيق أو مسح بياناته يزيل كل ما هو محفوظ على جهازك.</p>
 
   <h3>4. بمَن يتصل التطبيق وماذا يُرسل</h3>
   <p>مثل أي تطبيق يعمل عبر الإنترنت، كل اتصال يكشف عنوان IP لجهازك ومعلومات تقنية أساسية عن الطلب للسيرفر الذي يتصل به التطبيق. وبالإضافة إلى ذلك:</p>
   <ul>
     <li><strong>مزوّد المحتوى الخاص بك</strong> – يتصل التطبيق بالمزوّد والعناوين التي تضيفها، ويرسل إليها بيانات الدخول التي أدخلتها، لتحميل قوائمك وتشغيل البث. وتنطبق سياسة الخصوصية الخاصة بهذا المزوّد.</li>
-    <li><strong>أكواد التفعيل</strong> – إذا سجّلت الدخول لدى مزوّد باستخدام كود تفعيل، يرسل التطبيق الكود ومعرّف الجهاز الخاص بالتطبيق (انظر البند 5) إلى خدمة التفعيل لدى هذا المزوّد، ليتمكّن المزوّد من ربط الكود بجهازك.</li>
+    <li><strong>أكواد التفعيل (خدمة التفعيل لدى الصفوة El Safwa)</strong> – إذا سجّلت الدخول باستخدام كود تفعيل، يرسل التطبيق الكود ومعرّف الجهاز الخاص بالتطبيق (انظر البند 5) إلى خدمة التفعيل التي تديرها الصفوة El Safwa، والتي تربط الكود بجهازك. وتعيد الخدمة بيانات الدخول لدى المزوّد المرتبطة بهذا الكود (عنوان السيرفر واسم المستخدم وكلمة المرور)، ويحفظها التطبيق على جهازك. في هذا النوع من الدخول لا يرفع التطبيق أي اسم مستخدم أو كلمة مرور لدى المزوّد.</li>
     <li><strong>إعدادات التطبيق</strong> – عند التشغيل ينزّل التطبيق ملف إعدادات صغيرًا (إعدادات التطبيق وقائمة الخدمات المدعومة) من Google Firebase Realtime Database، ومن GitHub وjsDelivr كنسخ احتياطية. هذه تنزيلات عادية ولا يُرسل فيها أي شيء عنك. السياسات: <a href="https://policies.google.com/privacy" rel="noopener">Google</a>، <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub</a>، <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" rel="noopener">jsDelivr</a>.</li>
     <li><strong>TMDB (قاعدة بيانات الأفلام)</strong> – لعرض الصور والأوصاف والتقييمات، يرسل التطبيق إلى TMDB اسم الفيلم أو المسلسل وسنته ولغة التطبيق، ويحمّل الصور من TMDB. يستخدم هذا المنتج واجهة TMDB لكنه غير معتمد أو موثّق من TMDB. <a href="https://www.themoviedb.org/privacy-policy" rel="noopener">سياسة خصوصية TMDB</a>.</li>
-    <li><strong>الاتصال الذكي Smart Connect (اختياري)</strong> – فقط إذا استخدمت ميزة Smart Connect بكود Smart Connect: يرسل التطبيق الكود ومعرّف الجهاز إلى خدمة الوسيط (Relay) الخاصة بـ Smart Connect (يديرها شريك)، وعند التفعيل الأول يرسل عنوان سيرفر مزوّدك واسم المستخدم وكلمة المرور ليتمكّن الوسيط من الاتصال بهذا المزوّد نيابةً عنك. بعدها تمر قوائم مزوّدك (وحسب الباقة، البث أيضًا) عبر الوسيط، ويبلّغ التطبيق عن عناوين المزوّد التي عملت. إذا لم تستخدم Smart Connect لا يُرسل أي شيء إلى الوسيط.</li>
+    <li><strong>الاتصال الذكي Smart Connect (اختياري)</strong> – فقط إذا استخدمت ميزة Smart Connect بكود Smart Connect: يرسل التطبيق الكود ومعرّف الجهاز إلى خدمة Smart Connect التي تديرها الصفوة El Safwa، للتحقق من الكود وربطه بجهازك. وفي كل مرة تُوصَل فيها إحدى قوائمك عبر Smart Connect (بما في ذلك التجديد التلقائي أثناء الاستخدام)، يرسل التطبيق أيضًا عنوان سيرفر مزوّد هذه القائمة واسم المستخدم وكلمة المرور، لتتمكّن الخدمة من الاتصال بمزوّدك نيابةً عنك. وتعيد الخدمة بيانات الاتصال المطلوبة وحالة باقتك والبيانات المتبقية. بعدها تمر قوائم مزوّدك (وحسب الباقة، البث أيضًا) عبر الخدمة، ويبلّغ التطبيق عن عناوين المزوّد التي عملت. إذا لم تستخدم Smart Connect لا يُرسل أي شيء إلى هذه الخدمة.</li>
     <li><strong>روابط التواصل</strong> – إذا ضغطت على رابط دعم أو واتساب يظهر في التطبيق، يُفتح ذلك التطبيق أو الموقع وتنطبق سياسته الخاصة.</li>
   </ul>
 
   <h3>5. معرّف الجهاز</h3>
-  <p>ينشئ التطبيق معرّفًا خاصًا به للجهاز مشتقًا (بتجزئة أحادية الاتجاه) من معرّف أندرويد الخاص بالتطبيق (<code dir="ltr">ANDROID_ID</code>). يظهر لك داخل التطبيق ويُستخدم <strong>فقط لوظائف التطبيق</strong>: ربط كود التفعيل أو كود Smart Connect بجهازك. <strong>لا</strong> يُستخدم للإعلانات أو التحليلات أو لتتبّعك عبر التطبيقات أو المواقع، ولا يُرسل إلى المطوّر.</p>
+  <p>ينشئ التطبيق معرّفًا خاصًا به للجهاز مشتقًا (بتجزئة أحادية الاتجاه) من معرّف أندرويد الخاص بالتطبيق (<code dir="ltr">ANDROID_ID</code>). يظهر لك داخل التطبيق (ضمن الإعدادات) ويُستخدم <strong>فقط لوظائف التطبيق</strong>: ربط كود التفعيل أو كود Smart Connect بجهازك. ولهذا الغرض يُرسل إلى خدمة التفعيل لدى الصفوة El Safwa عند الدخول بكود تفعيل، وإلى خدمة Smart Connect لدى الصفوة El Safwa إذا استخدمت Smart Connect. <strong>لا</strong> يُستخدم للإعلانات أو التحليلات أو لتتبّعك عبر التطبيقات أو المواقع. يمكنك طلب حذفه (البند 12).</p>
 
   <h3>6. لا تحليلات، لا إعلانات، لا بيع للبيانات</h3>
   <ul>
@@ -148,7 +148,7 @@
   <p>يستخدم التطبيق: الوصول إلى الإنترنت (لتشغيل المحتوى الخاص بك)، وخدمة في المقدّمة (لإكمال التنزيلات التي بدأتها مع إشعار ظاهر)، ومنع السكون (حتى لا تنطفئ الشاشة أثناء تشغيل الفيديو). لا يصل التطبيق إلى جهات الاتصال أو الموقع أو الكاميرا أو الميكروفون أو الملفات خارج التطبيق.</p>
 
   <h3>8. الأمان ومدة الاحتفاظ</h3>
-  <p>تُحفظ المعلومات التي تُدخلها في التخزين الخاص بالتطبيق على جهازك طالما تحتفظ بها؛ يمكنك حذف قوائم التشغيل والمفضّلة والتنزيلات من داخل التطبيق في أي وقت، أو إزالة كل شيء بمسح بيانات التطبيق أو حذفه. الاتصالات مع TMDB وسيرفرات الإعدادات ووسيط Smart Connect تستخدم HTTPS المشفّر، أما الاتصال بمزوّدك فيستخدم العنوان الذي يعطيك إياه المزوّد.</p>
+  <p>تُحفظ المعلومات التي تُدخلها في التخزين الخاص بالتطبيق على جهازك طالما تحتفظ بها؛ يمكنك حذف قوائم التشغيل والمفضّلة والتنزيلات من داخل التطبيق في أي وقت، أو إزالة كل شيء بمسح بيانات التطبيق أو حذفه. الاتصالات مع TMDB وسيرفرات الإعدادات وخدمة Smart Connect تستخدم HTTPS المشفّر. أما خدمة التفعيل ومزوّدك فقد يستخدمان HTTP غير المشفّر، حسب العنوان المستخدم.</p>
 
   <h3>9. الأطفال</h3>
   <p>التطبيق غير موجّه للأطفال دون 13 عامًا وغير مصمَّم لهم. ويوفّر رقابة أبوية اختيارية (أقسام مقفلة ورقم سري) يمكن للوالدين استخدامها.</p>
@@ -162,7 +162,7 @@
   <h3 id="data-deletion-ar">12. طلب حذف البيانات</h3>
   <p>يوضّح هذا القسم كيف تطلب من الصفوة El Safwa، مطوّر تطبيق <strong>Sawa Plus Pro</strong>، حذف بياناتك.</p>
   <p><strong>طريقة طلب الحذف:</strong> أرسل رسالة إلى <a href="mailto:support@safwa.vip" dir="ltr">support@safwa.vip</a> من بريدك للتواصل، واذكر فيها <strong>معرّف الجهاز (Device ID)</strong> الظاهر في التطبيق ضمن الإعدادات.</p>
-  <p><strong>ما الذي يُحذف:</strong> معرّف الجهاز المرتبط بتفعيلك على خدمة التفعيل الخاصة بنا.</p>
+  <p><strong>ما الذي يُحذف:</strong> معرّف الجهاز المرتبط بتفعيلك على خدمة التفعيل الخاصة بنا، مع أي بيانات Smart Connect مرتبطة به (ربط كودك بجهازك، وعنوان المزوّد وبيانات الدخول المرسلة عبر Smart Connect).</p>
   <p><strong>ما الذي يُحتفظ به:</strong> لا شيء آخر. مفضّلتك وسجل المشاهدة وملفاتك الشخصية وإعداداتك محفوظة على جهازك فقط، وتُزال عند مسح بيانات التطبيق أو حذفه.</p>
   <p><strong>المدة:</strong> يكتمل الحذف خلال 30 يومًا من تاريخ طلبك.</p>
 </section>
